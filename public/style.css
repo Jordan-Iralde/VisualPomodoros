@@ -1,0 +1,64 @@
+body{
+    background:#111827;
+    color:white;
+    font-family:Arial, sans-serif;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.timer-card{
+    background:#1f2937;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+}
+
+.timer-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.time{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.status{
+    margin-top:10px;
+}
+
+.buttons{
+    margin-top:15px;
+}
+
+button{
+    padding:8px 15px;
+    margin-right:5px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.start{
+    background:#2563eb;
+    color:white;
+}
+
+.pause{
+    background:#f59e0b;
+}
+
+.finish{
+    background:#16a34a;
+    color:white;
+}
+
+.reset{
+    background:#dc2626;
+    color:white;
+}
